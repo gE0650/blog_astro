@@ -5,13 +5,13 @@ createdAt: "2026-12-15"
 published: true
 ---
 
-今年 GeekGame 和京华杯合办成了 TPCTF. 主包用不起顶级模型, 在人机协同赛道一开局就处于劣势. 再加上连续三天高强度和 AI 对话, 感觉很容易从比赛打成破甲大赛, 人也会先被聊天框耗尽 MP. 隔壁智能体赛道各队用的模型相同, 比的是环境配置和 Agent 设计, 听起来更适合主包这种装备还没毕业的选手, 遂选择了智能体赛道. ![凶凶?!](./xiong.png)
+![凶凶?!](./xiong.png) 今年 GeekGame 和京华杯合办成了 TPCTF. 主包用不起顶级模型, 在人机协同赛道一开局就处于劣势. 再加上连续三天高强度和 AI 对话, 感觉很容易从比赛打成破甲大赛, 人也会先被聊天框耗尽 MP. 隔壁智能体赛道各队用的模型相同, 比的是环境配置和 Agent 设计, 听起来更适合主包这种装备还没毕业的选手, 遂选择了智能体赛道.
 
 ## 入围赛
 
 14 号的入围赛是唯一一个 Agent 在本地运行的阶段. 配好令牌等认证信息, 再接上比赛的 MCP, 理论上 Grok 就能自动开打. 主包赛前完全没研究过这套配置, 只能在比赛现场临时补课.
 
-<span class="tpctf-spoiler" title="悬浮查看">比赛前几个小时服务还不太稳定</span>, 等主包把环境配好, 赛程已经过半了. 好在题目不多, Grok 最后还是做完了大多数题目, 新手村总算没直接暴毙.
+||比赛前几个小时服务还不太稳定||, 等主包把环境配好, 赛程已经过半了. 好在题目不多, Grok 最后还是做完了大多数题目, 新手村总算没直接暴毙.
 
 ## 初赛
 
@@ -62,7 +62,7 @@ AI 给出的解决方法是, 让 subagent 不再只在完成任务后写结论, 
 
 吃过前一轮的亏, 第三轮提示词里专门补了测试环境说明. 这轮出题顺利不少, 只是全场题目似乎有点井喷, 比赛结束时还有近一百道待审. 
 
-决赛题目列表里只看到了 QJS Oracle. 30 支队伍里有 19 支做出来了, 而且用时普遍不长. <span class="tpctf-spoiler" title="悬浮查看">看来这题大概确实有点水.</span>
+决赛题目列表里只看到了 QJS Oracle. 30 支队伍里有 19 支做出来了, 而且用时普遍不长. ||看来这题大概确实有点水.||
 
 ## 决赛(解题赛)
 
@@ -105,7 +105,7 @@ AI 给出的解决方法是, 让 subagent 不再只在完成任务后写结论, 
 <style>
   .content-page-body p:has(> img[alt="凶凶?!"]) img {
     float: right;
-    width: min(24%, 10rem);
+    width: min(12%, 5rem);
     height: auto;
     margin: 0.2em 0 1em 1.25em;
   }
@@ -117,25 +117,6 @@ AI 给出的解决方法是, 让 subagent 不再只在完成任务后写结论, 
     }
   }
 
-  .tpctf-spoiler {
-    color: #171717;
-    background: #171717;
-    border-radius: 0.2em;
-    padding: 0 0.2em;
-    cursor: help;
-    transition: color 160ms ease;
-  }
-
-  .tpctf-spoiler:hover,
-  .tpctf-spoiler:focus-visible {
-    color: inherit;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .tpctf-spoiler {
-      transition: none;
-    }
-  }
 </style>
 
 ---
