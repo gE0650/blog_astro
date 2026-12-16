@@ -103,7 +103,8 @@ AI 给出的解决方法是, 让 subagent 不再只在完成任务后写结论, 
 初赛时策略似乎有点保守, 不利于抢首解, 同时某些有机会做出的难题也因此拖延了实例分配. 决赛在提示词中增加了 "计分与「血」策略", 成功抢到了几个前三解. 
 
 <style>
-  .content-page-body p:has(> img[alt="凶凶?!"]) img {
+  .content-page-body p:has(> img[alt="凶凶?!"]) { display: flow-root; }
+  .content-page-body p > img[alt="凶凶?!"]:only-child {
     float: right;
     width: min(12%, 5rem);
     height: auto;
@@ -111,12 +112,11 @@ AI 给出的解决方法是, 让 subagent 不再只在完成任务后写结论, 
   }
 
   @media (max-width: 600px) {
-    .content-page-body p:has(> img[alt="凶凶?!"]) img {
+    .content-page-body p > img[alt="凶凶?!"]:only-child {
       width: min(40%, 9rem);
       margin-left: 0.75em;
     }
   }
-
 </style>
 
 ---
