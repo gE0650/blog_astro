@@ -5,7 +5,7 @@ createdAt: "2026-02-07"
 published: true
 ---
 
-本篇仅记录主包建hugo博客的过程, 大量内容由AI生成, 不保证适用
+本篇仅记录gE建hugo博客的过程, 大量内容由AI生成, 不保证适用
 
 ---
 
@@ -16,7 +16,7 @@ published: true
 sudo dnf install hugo
 ```
 
-某些主题(如主包使用的Papermod)需要下载 Extended 版渲染 SCSS
+某些主题(如gE使用的Papermod)需要下载 Extended 版渲染 SCSS
 可以通过 `hugo version` 检查版本
 如果需要 Extended 版且 `dnf` 不行, 可以考虑在[Hugo Github Release](https://github.com/gohugoio/hugo/releases) 下载二进制文件
 
@@ -27,7 +27,7 @@ cd my_blog
 git init
 ```
 
-安装主题, 主包选了Papermod
+安装主题, gE选了Papermod
 在项目目录里执行
 ```bash
 # 添加 PaperMod 仓库到 themes 文件夹
@@ -36,7 +36,7 @@ git submodule add --depth=1 https://github.com/adityatelange/hugo-PaperMod.git t
 
 ---
 
-此时遇到了DNS解析失败的问题, 主包系统是Fedora43, 使用 NetworkManager 管理网络
+此时遇到了DNS解析失败的问题, gE系统是Fedora43, 使用 NetworkManager 管理网络
 因此可以直接给当前的连接指定 DNS
 
 查看当前连接
@@ -79,7 +79,7 @@ git push -u origin main
 
 ## 服务器端配置
 
-主包打算把文件放在用户文件夹下
+gE打算把文件放在用户文件夹下
 创建目录
 ```bash
 mkdir -p ~/hugo_blog/public
@@ -108,7 +108,7 @@ docker-compose up -d
 
 ---
 
-主包此时遇到了用户权限不足的问题(因为主包没用sudo登陆), 需要将用户加入Docker组
+gE此时遇到了用户权限不足的问题(因为gE没用sudo登陆), 需要将用户加入Docker组
 
 创建 docker 组
 ```bash
@@ -261,7 +261,7 @@ docker-compose up -d
 - **端口范围**：`81`
 - **授权对象**：`0.0.0.0/0`(代表允许所有人访问, 建议改成自己IP)
 
-做到这步时主包发现自己之前只是实名而非报备, 报备要求实名日期 >= 3天, 只能等了
+做到这步时gE发现自己之前只是实名而非报备, 报备要求实名日期 >= 3天, 只能等了
 
 ---
 
@@ -278,7 +278,7 @@ docker-compose up -d
 
 - `Domain Names`: 填写域名, 不需要www前缀, 记得区分大小写
 - `Scheme`: 内部通信, 故选http
-- `Forward Hostname`, `Forward Port`: 和 `docker-compose.yml` 保持一致即可, 主包这里分别填了 `hugo_blog` 和 `80`
+- `Forward Hostname`, `Forward Port`: 和 `docker-compose.yml` 保持一致即可, gE这里分别填了 `hugo_blog` 和 `80`
 - `Cache Assets`: 能减轻后端负担, 但容易导致更新延迟, 建议在网站稳定运行后打开
 - `Block Common Exploits`: 阻挡常见攻击, 建议打开
 - `Websockets Support`: 如果博客需要评论or实时功能则开启, 考虑到占用资源不多, 建议打开
